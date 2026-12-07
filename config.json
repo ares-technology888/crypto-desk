@@ -1,0 +1,75 @@
+{
+  "mode": "paper",
+  "paper_pot_eth": 1.0,
+  "max_positions": 2,
+  "max_position_pct_of_pot": 0.25,
+  "target_pct": 6.0,
+  "stop_atr_mult": 2.0,
+  "stop_pct_floor": 4.0,
+  "time_stop_days": 7,
+  "kill_switch_week_pct": -10.0,
+  "stand_aside_score": 0.6,
+  "max_candidates": 5,
+  "candle_candidates": 5,
+  "fee_pct_per_leg": 0.5,
+  "gates": {
+    "min_quote_volume_usdc": 500000,
+    "max_spread_pct": 0.15,
+    "min_position_to_min_size": 20,
+    "new_listing_volume_exempt_days": 14
+  },
+  "atr_pct_band": [
+    1.5,
+    12.0
+  ],
+  "max_extension_pct": 12.0,
+  "parking": [
+    "USDC",
+    "USDT",
+    "USDS",
+    "EURC",
+    "DAI"
+  ],
+  "weights": {
+    "momentum": 0.3,
+    "volume_expansion": 0.2,
+    "trend": 0.2,
+    "atr_adequacy": 0.15,
+    "spread_quality": 0.15
+  },
+  "portfolio_id": "54415d7d-7f3b-5915-be70-9f193c055638",
+  "ticker_candidates": 12,
+  "target_mult_of_stop": 1.5,
+  "max_position_pct_note": "0.25 = half size; raise to 0.5 once real ETH is deposited",
+  "slippage_pct": 0.15,
+  "rules_frozen_until": "2026-11-26",
+  "min_paper_trades_before_live": 30,
+  "live_hit_rate_bar": 0.55,
+  "max_paper_drawdown_pct": 15.0,
+  "first_live_size_pct_of_pot": 0.1,
+  "test_window": {
+    "start": "2026-11-19",
+    "end": "2026-12-09",
+    "days": 21,
+    "checkpoints": [
+      "2026-11-22",
+      "2026-11-26",
+      "2026-11-29",
+      "2026-12-04"
+    ],
+    "verdict_at_end": [
+      "go live",
+      "extend",
+      "redesign",
+      "abandon"
+    ],
+    "pace": {
+      "needed_total": 30,
+      "trades_done": 11,
+      "day": 6,
+      "rate_needed_per_day": 1.43
+    }
+  },
+  "entry_max_over_mean_pct": 2.0,
+  "fill_expiry_hours": 12
+}
