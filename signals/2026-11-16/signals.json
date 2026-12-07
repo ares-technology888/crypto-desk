@@ -1,0 +1,44 @@
+{
+  "ts": "2026-11-16T15:58:21.427855+00:00",
+  "verdict": "propose",
+  "pot_eth": 1.0,
+  "mode": "paper",
+  "candidates": [
+    {
+      "product_id": "AAVE-USDC",
+      "base": "AAVE",
+      "quote": "USDC",
+      "price": 107.96,
+      "bid": 108.15,
+      "ask": 108.17,
+      "spread_pct": 0.0185,
+      "quote_vol_24h": 6572837.67,
+      "pct24": 1.41850634100517,
+      "new_listing": true,
+      "prelim": 0.9929544387036189,
+      "atr": 1.4942857142857164,
+      "atr_pct": 1.384,
+      "mom": 0.0,
+      "trend": 0.5,
+      "extension_pct": -0.57,
+      "atr_ok": 0.99,
+      "spread_q": 0.877,
+      "vol_exp": 1.0,
+      "ema20": 108.58400568280629,
+      "ema50": 107.83506893393535,
+      "blockers": [
+        "atr 1.384% outside 1.5-12.0%"
+      ],
+      "score": 0.6967,
+      "notional_usdc": 910.25,
+      "size_units": 8.431,
+      "entry_limit": 108.15,
+      "tp1": 111.3945,
+      "stop": 105.90857143,
+      "rr": 1.45,
+      "time_stop": "2026-11-19",
+      "thesis": "Only name that passed all volume/spread gates and held above its 20-period mean through a -20% weekly tape; relative strength on a red day. Risk is that volatility has collapsed (ATR 1.38%), so +3% needs a catalyst rather than drift.",
+      "invalidation": "1h close back under 106.40 (below the 105.9-106.4 shelf and under the 20-EMA), or volume sinking under 500 AAVE/h."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"pair": "AAVE-USDC", "entry": 108.15, "tp1": 111.3945, "stop": 105.90857143, "size": 8.431, "time_stop": "2026-11-19", "score": 0.6967, "opened": "2026-11-16", "closed": false}
+{"pair": "NEAR-USDC", "entry": 3.3654, "tp1": 3.466362, "stop": 3.281265, "size": 269.567, "time_stop": "2026-11-21", "score": 0.8322, "opened": "2026-11-18", "closed": false}
+{"pair": "PEARL-USD", "entry": 2.0095, "tp1": 2.069785, "stop": 1.9592625, "size": 435.93, "time_stop": "2026-11-21", "score": 0.995, "opened": "2026-11-18", "closed": false}
+{"pair": "CT-USD", "entry": 0.11891, "tp1": 0.1224773, "stop": 0.11593725, "size": 7421.8, "time_stop": "2026-11-21", "score": 0.78, "opened": "2026-11-18", "closed": false}
+{"pair": "AKT-USD", "entry": 0.5073, "tp1": 0.522519, "stop": 0.4946175, "size": 1737.38, "time_stop": "2026-11-21", "score": 0.4288, "opened": "2026-11-18", "closed": false}
+{"pair": "ICNT-USD", "entry": 0.3261, "tp1": 0.335883, "stop": 0.3179475, "size": 2694.1, "time_stop": "2026-11-21", "score": 0.9081, "opened": "2026-11-18", "closed": false}
+{"pair": "TRUST-USD", "entry": 0.0495, "tp1": 0.050985, "stop": 0.0482625, "size": 17676.4, "time_stop": "2026-11-21", "score": 0.6036, "opened": "2026-11-18", "closed": false}
+{"pair": "CT-USD", "entry": 0.11609, "tp1": 0.1195727, "stop": 0.11318775, "size": 7539.5, "time_stop": "2026-11-21", "score": 0.5236, "opened": "2026-11-18", "closed": false}

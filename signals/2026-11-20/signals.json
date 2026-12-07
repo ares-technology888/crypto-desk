@@ -1,0 +1,53 @@
+{
+  "ts": "2026-11-20T08:00:42.473927+00:00",
+  "verdict": "propose",
+  "kill_switch": null,
+  "pot_eth": 1.0,
+  "mode": "paper",
+  "candidates": [
+    {
+      "product_id": "CT-USD",
+      "base": "CT",
+      "quote": "USD",
+      "price": 0.12795,
+      "bid": 0.12765,
+      "ask": 0.12766,
+      "spread_pct": 0.0078,
+      "quote_vol_24h": 1159253.75,
+      "pct24": 2.2945314998401134,
+      "new_listing": true,
+      "prelim": 0.9116,
+      "_vr": 0.9096774193548387,
+      "_mr": 0.9129032258064517,
+      "atr": 0.0032114285714285712,
+      "atr_pct": 2.51,
+      "mom": 15.171,
+      "trend": 1.5,
+      "extension_pct": 1.47,
+      "atr_ok": 1.0,
+      "spread_q": 0.948,
+      "vol_exp": 1.0,
+      "ema20": 0.1260977933870232,
+      "ema50": 0.12243830919274322,
+      "blockers": [],
+      "score": 0.9922,
+      "notional_usdc": 437.99,
+      "size_units": 3423.1,
+      "entry_limit": 0.12765,
+      "stop": 0.12122714,
+      "risk_pct": 5.03,
+      "target_pct": 7.54,
+      "tp1": 0.13727481,
+      "rr": 1.5,
+      "time_stop": "2026-11-27",
+      "thesis": "19 Nov: Sui's Hashi went to mainnet and Concrete/Blueprint was named by Sui and The Block among the five Sui DeFi protocols giving retail access to hBTC lending and managed vaults, with Concrete's own X confirming the Sui/hBTC work; rollout continues through 2026-27 and CT is back at its 20-EMA (1.47% ext) on $1.16M volume after a +15.7% 7d reclaim off the 0.103 low. Re-entry, technical trade.",
+      "invalidation": "stop 0.12122714 (-5.03%); thesis dead if no Concrete-hosted hBTC vault/market actually ships before the 27 Nov time stop, or if price closes under EMA20 0.12610 and the mean rolls over."
+    }
+  ],
+  "regime": {
+    "btc_pct_7d": -10.53,
+    "btc_last": 61761.52,
+    "fear_greed": 12,
+    "fear_greed_label": "Extreme Fear"
+  }
+}

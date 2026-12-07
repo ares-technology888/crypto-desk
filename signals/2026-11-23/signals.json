@@ -1,0 +1,66 @@
+{
+  "ts": "2026-11-23T08:01:46.538002+00:00",
+  "verdict": "propose",
+  "kill_switch": null,
+  "pot_eth": 1.0,
+  "mode": "paper",
+  "candidates": [
+    {
+      "product_id": "PUMP-USD",
+      "base": "PUMP",
+      "quote": "USD",
+      "price": 0.002583,
+      "bid": 0.002591,
+      "ask": 0.002592,
+      "spread_pct": 0.0386,
+      "quote_vol_24h": 2191083.42,
+      "pct24": 7.714762301918254,
+      "new_listing": true,
+      "prelim": 0.9575,
+      "_vr": 0.9650793650793651,
+      "_mr": 0.9523809523809523,
+      "atr": 4.242857142857142e-05,
+      "atr_pct": 1.643,
+      "mom": -2.983,
+      "trend": 1.5,
+      "extension_pct": 1.61,
+      "atr_ok": 1.0,
+      "spread_q": 0.743,
+      "vol_exp": 1.0,
+      "ema20": 0.0025421618232300746,
+      "ema50": 0.002494426998908985,
+      "blockers": [],
+      "score": 0.9614,
+      "notional_usdc": 430.25,
+      "size_units": 166567.0,
+      "entry_limit": 0.002591,
+      "stop": 0.00248736,
+      "risk_pct": 4.0,
+      "target_pct": 6.0,
+      "tp1": 0.00274646,
+      "rr": 1.5,
+      "time_stop": "2026-11-30",
+      "thesis": "Oversold bounce, not a trend: PUMP sits 1.6% over EMA20 (at the mean) after a 32% week and an 8.7% Nov-13 dump on team unlocks sent to Coinbase. Supply window is genuinely clean - next unlock 25 Nov is 2.08M PUMP (~$5K dust), the real 625M insider tranche is 12 Dec, outside the 30 Nov stop - and half of protocol revenue still auto-buys and burns (6% target = 6x the 1% round-trip fee). Nov-30 sign-in migration and Ansem's 22 Nov 'bottom Mon/Tue' call are the only catalysts and both are soft. Low confidence, half size.",
+      "invalidation": "Thesis dead on a 4h close below 0.00250 (back under EMA20 = bounce failed) - cut there ahead of the 0.0024874 mechanical stop; failing the 0.0027 demand zone is the structure warning. Fundamental invalidation: two consecutive days of buyback under $400K (21 Nov printed $451K, 22 Nov printed $0) - the burn is the only structural bid and it is shrinking with revenue. Working bid 0.00250 with a 24h expiry, not the 0.002591 ask.",
+      "reason_score": 6,
+      "reason_fails": [
+        "tape"
+      ],
+      "research_sources": [
+        "pump.fun public buyback ledger (daily burns/prices)",
+        "pumpfyi.com buybacks dataset (DefiLlama 30d, -40.1% MoM)",
+        "tokenbuybacks.app history (21 Nov $451K, 22 Nov $0)",
+        "vestream.io + naut.so unlock tables (25 Nov 2.08M dust; 12 Dec 625M)",
+        "CoinMarketCap top story, 13 Nov (1.458B team unlock to Coinbase, structure break)",
+        "Ansem call, 22 Nov (Odaily / BlockBeats / Gate translations)",
+        "basecamp.markets + solsmint (revenue -43% in 5 weeks, memecoin sector de-rate)"
+      ]
+    }
+  ],
+  "regime": {
+    "btc_pct_7d": -4.44,
+    "btc_last": 61418.77,
+    "fear_greed": 11,
+    "fear_greed_label": "Extreme Fear"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "ts": "2026-11-16T15:57:22.778636+00:00",
+  "survivors": 20,
+  "rejected": {
+    "parking": [
+      "USDC-EUR",
+      "USDT-USDC",
+      "EURC-USDC"
+    ]
+  },
+  "eth_usdc": 1820.51,
+  "candidates": [
+    {
+      "product_id": "AAVE-USDC",
+      "base": "AAVE",
+      "quote": "USDC",
+      "price": 107.96,
+      "bid": 108.15,
+      "ask": 108.17,
+      "spread_pct": 0.0185,
+      "quote_vol_24h": 6572837.67,
+      "pct24": 1.41850634100517,
+      "new_listing": true,
+      "prelim": 0.9929544387036189
+    },
+    {
+      "product_id": "QNT-USDC",
+      "base": "QNT",
+      "quote": "USDC",
+      "price": 154.91,
+      "bid": 155.25,
+      "ask": 155.34,
+      "spread_pct": 0.058,
+      "quote_vol_24h": 6156019.46,
+      "pct24": 0.99752249315426,
+      "new_listing": true,
+      "prelim": 0.698265745207982
+    },
+    {
+      "product_id": "NEAR-USDC",
+      "base": "NEAR",
+      "quote": "USDC",
+      "price": 3.1564,
+      "bid": 3.1534,
+      "ask": 3.1549,
+      "spread_pct": 0.0476,
+      "quote_vol_24h": 18707816.29,
+      "pct24": 0.84022874668541,
+      "new_listing": true,
+      "prelim": 0.588160122679787
+    },
+    {
+      "product_id": "ETH-USDC",
+      "base": "ETH",
+      "quote": "USDC",
+      "price": 1820.51,
+      "bid": 1820.87,
+      "ask": 1820.88,
+      "spread_pct": 0.0005,
+      "quote_vol_24h": 333324776.92,
+      "pct24": 0.63070034823946,
+      "new_listing": true,
+      "prelim": 0.44149024376762197
+    },
+    {
+      "product_id": "DOGE-USDC",
+      "base": "DOGE",
+      "quote": "USDC",
+      "price": 0.058816,
+      "bid": 0.05872,
+      "ask": 0.05873,
+      "spread_pct": 0.017,
+      "quote_vol_24h": 6973931.83,
+      "pct24": 0.57455540355677,
+      "new_listing": true,
+      "prelim": 0.402188782489739
+    },
+    {
+      "product_id": "VVV-USDC",
+      "base": "VVV",
+      "quote": "USDC",
+      "price": 19.8336,
+      "bid": 19.8028,
+      "ask": 19.8192,
+      "spread_pct": 0.0828,
+      "quote_vol_24h": 9650425.39,
+      "pct24": 0.13126274763222,
+      "new_listing": true,
+      "prelim": 0.091883923342554
+    }
+  ],
+  "spread_rejected": 0
+}

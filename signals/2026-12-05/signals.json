@@ -1,0 +1,72 @@
+{
+  "ts": "2026-12-05T08:01:17.414415+00:00",
+  "verdict": "stand_aside",
+  "kill_switch": null,
+  "pot_eth": 1.0,
+  "mode": "paper",
+  "candidates": [
+    {
+      "product_id": "ALGO-USD",
+      "base": "ALGO",
+      "quote": "USD",
+      "price": 0.10767,
+      "bid": 0.1076,
+      "ask": 0.10771,
+      "spread_pct": 0.1022,
+      "quote_vol_24h": 11886056.34,
+      "pct24": 9.387381895763491,
+      "new_listing": false,
+      "prelim": 0.9526,
+      "_vr": 0.9210526315789473,
+      "_mr": 0.9736842105263158,
+      "atr": 0.005341428571428571,
+      "atr_pct": 4.961,
+      "mom": 34.134,
+      "trend": 1.5,
+      "ema": 0.10133748064341472,
+      "extension_pct": 6.25,
+      "atr_ok": 1.0,
+      "spread_q": 0.319,
+      "vol_exp": 1.0,
+      "ema20": 0.10133748064341472,
+      "ema50": 0.09714916507403501,
+      "blockers": [],
+      "score": 0.8978,
+      "notional_usdc": 351.97,
+      "size_units": 3268.9,
+      "needs_pullback": true,
+      "entry_limit": 0.10336,
+      "stop": 0.09267714,
+      "risk_pct": 10.34,
+      "target_mult": 1.5,
+      "target_pct": 15.51,
+      "tp1": 0.11939114,
+      "rr": 1.5,
+      "time_stop": "2026-12-11",
+      "thesis": "NSA post-quantum advisory (2 Dec) plus Algorand's 1 Dec EVM/Solidity-Pera launch repriced a technology live since 2022, not a new deployment: +25% in four hours on 3 Dec, another +9-21% on 4 Dec, all against BTC -24.9%/7d and F&G 9. Real rotation, but every dated event already fired and Solidity GA is early 2027 - outside the 11 Dec stop.",
+      "invalidation": "Close below 0.0927 (stop, -10.3% from the 0.10336 bid) kills the rotation thesis; failing that, a 6h close back under 0.0955 - the 3 Dec 18:00 low shelf - means the 0.088-0.110 churn has rolled over and the bid is chasing a spent move. Time stop 11 Dec with no new dated catalyst.",
+      "reason_score": 3,
+      "reason_detail": "3/7: passes cost coverage (15.51% target = 13x the 1.15% round trip), no supply event (fully unlocked Jun 2026, nothing dated in 90d, +0.34%/90d emissions), tape alignment (up while BTC -24.9%/7d). Fails dated-catalyst-in-window (3-4 Dec events, GA early 2027), structure (6.25% over the 20-mean, limit only 3.0% under spot / 15.7% over the 5-day mean, and the 0.10336 bid sits mid-range not at a pullback), depth (0.1022% spread = 2x the 0.05% bar), token capture (Q3 fees ~98k ALGO, no burn or buyback, Foundation sells to fund ops).",
+      "verdict": "rejected"
+    }
+  ],
+  "regime": {
+    "btc_pct_7d": -24.9,
+    "btc_last": 44706.97,
+    "fear_greed": 9,
+    "fear_greed_label": "Extreme Fear"
+  },
+  "research": {
+    "ts": "2026-12-05T08:20:00+00:00",
+    "sources": [
+      "https://algorand.co/blog/algorand-opens-its-network-wallets-and-post-quantum-security-to-the-evm-ecosystem",
+      "https://www.fxstreet.com/cryptocurrencies/news/zec-strk-and-algo-rally-on-quantum-resistant-crypto-demand-202612041141",
+      "https://x.com/coingecko/status/2128742422985257325",
+      "https://www.weex.com/learn/articles/quantum-resistant-coins-rally-qrl-50-algo-18-which-hold-dqnzbhjz80jx2rbl9xzfcyha",
+      "https://mrnasdog.com/research/algo",
+      "https://tokenradar.ai/tokens/algorand/tokenomics",
+      "https://bsc.news/news/algorand-algo-quantum-evm-pera-launch"
+    ],
+    "note": "Candles (6h, Coinbase): move is 3 Dec 06:00-18:00 (0.0785 -> 0.1195 high, 25% in 4h), 5-day mean 0.08932, price 0.1057 = +18% over that mean, two days of 0.088-0.110 churn since. Perp funding -0.0705% (shorts paying longs) - contested squeeze, not accumulation. Dropped: none unable to source."
+  }
+}

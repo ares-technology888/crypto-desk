@@ -1,0 +1,51 @@
+{
+  "ts": "2026-11-19T21:13:31.913542+00:00",
+  "verdict": "propose",
+  "kill_switch": null,
+  "pot_eth": 1.0,
+  "mode": "paper",
+  "candidates": [
+    {
+      "product_id": "ICNT-USD",
+      "base": "ICNT",
+      "quote": "USD",
+      "price": 0.4235,
+      "bid": 0.419,
+      "ask": 0.4195,
+      "spread_pct": 0.1193,
+      "quote_vol_24h": 1157842.31,
+      "pct24": 28.255602665051494,
+      "new_listing": true,
+      "prelim": 0.9629,
+      "_vr": 0.9120521172638436,
+      "_mr": 0.996742671009772,
+      "atr": 0.030242857142857148,
+      "atr_pct": 7.141,
+      "mom": 69.917,
+      "trend": 1.5,
+      "extension_pct": 8.45,
+      "atr_ok": 1.0,
+      "spread_q": 0.205,
+      "vol_exp": 1.0,
+      "ema20": 0.39049765345104215,
+      "ema50": 0.3455229202956032,
+      "blockers": [],
+      "score": 0.8807,
+      "notional_usdc": 438.75,
+      "size_units": 1036.0,
+      "entry_limit": 0.419,
+      "stop": 0.35851429,
+      "risk_pct": 14.44,
+      "target_pct": 21.66,
+      "tp1": 0.5097554,
+      "rr": 1.5,
+      "time_stop": "2026-11-26"
+    }
+  ],
+  "regime": {
+    "btc_pct_7d": -13.21,
+    "btc_last": 61907.18,
+    "fear_greed": 10,
+    "fear_greed_label": "Extreme Fear"
+  }
+}
