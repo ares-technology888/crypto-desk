@@ -71,5 +71,6 @@
     }
   },
   "entry_max_over_mean_pct": 2.0,
-  "fill_expiry_hours": 12
+  "fill_expiry_hours": 12,
+  "regime_gate_btc_7d_pct": -10.0
 }

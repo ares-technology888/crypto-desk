@@ -232,6 +232,22 @@ def cmd_tickers(args):
 
 
 # ---------------------------------------------------------------- score
+def regime_gate():
+    """Long-only dip-buying fails in a falling knife — Findings §24. Returns a reason or None."""
+    try:
+        cs = _get("/products/BTC-USD/candles?granularity=3600&limit=200")
+        closes = [r[4] for r in reversed(cs)]
+        if len(closes) <= 168:
+            return None
+        pct = (closes[-1] / closes[-168] - 1) * 100
+    except Exception:
+        return None
+    limit = CONFIG.get("regime_gate_btc_7d_pct", -10.0)
+    if pct <= limit:
+        return f"regime gate: BTC {pct:.2f}% on 7d, longs only above {limit}%"
+    return None
+
+
 def cmd_score(args):
     pre = json.load(open(os.path.join(sig_dir(), "prefilter.json")))
     candles = json.load(open(args.candles))
@@ -332,8 +348,14 @@ def cmd_score(args):
             if cum <= CONFIG["kill_switch_week_pct"]:
                 verdict = "stand_aside"
                 ks = f"kill switch: {cum:.2f}% realised over 7d (limit {CONFIG['kill_switch_week_pct']}%)"
+    rg = regime_gate()
+    if rg:
+        verdict = "stand_aside"
+        ks = f"{ks}; {rg}" if ks else rg
+
     if not top:
         top = live[:1]
+
 
     dump(os.path.join(sig_dir(), "signals.json"), {
         "ts": datetime.now(timezone.utc).isoformat(), "verdict": verdict,
