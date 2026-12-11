@@ -1,0 +1,52 @@
+{
+  "pairs": {
+    "ALGO-USD": {
+      "bid": 0.09805,
+      "ask": 0.09813
+    },
+    "FIGHT-USD": {
+      "bid": 0.0318,
+      "ask": 0.0319
+    },
+    "STRK-USD": {
+      "bid": 0.04372,
+      "ask": 0.04374
+    },
+    "RITUAL-USD": {
+      "bid": 0.05059,
+      "ask": 0.05178
+    },
+    "PEPE-USD": {
+      "bid": 3.7e-06,
+      "ask": 3.71e-06
+    },
+    "UMA-USD": {
+      "bid": 0.24111,
+      "ask": 0.24355
+    },
+    "AERO-USD": {
+      "bid": 0.32979,
+      "ask": 0.32986
+    },
+    "LIGHTER-USD": {
+      "bid": 1.99,
+      "ask": 1.992
+    },
+    "GRASS-USD": {
+      "bid": 0.2989,
+      "ask": 0.2992
+    },
+    "JTO-USD": {
+      "bid": 0.1546,
+      "ask": 0.1548
+    },
+    "TAO-USD": {
+      "bid": 145.28,
+      "ask": 145.34
+    },
+    "LINK-USD": {
+      "bid": 7.25,
+      "ask": 7.252
+    }
+  }
+}
